@@ -1,5 +1,3 @@
-# Welcome to the Aries Wiki
-
 **Aries** is a multi-vendor marketplace platform built as an **Nx 24** monorepo. It brings together a customer-facing storefront (**Dreircle**), a seller portal (**Aries Merchant Studio**), a central NestJS HTTP API gateway, TCP microservices for authentication, products, and utilities, and shared packages for contracts, UI components, database access, Redis, and error handling.
 
 This **Home** page is the starting point for understanding the architecture, domain model, authentication design, developer workflow, and current status of the repository (`hejian911/aries`).
